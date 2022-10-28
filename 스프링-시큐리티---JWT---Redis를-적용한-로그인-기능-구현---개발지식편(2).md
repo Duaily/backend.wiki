@@ -46,3 +46,5 @@ public class JwtAccessDeniedHandler implements AccessDeniedHandler {
 ````
 
 앞서 인증과 마찬가지로 응답에 403 응답코드를 지정하면 된다.
+
+https://sas-study.tistory.com/362
