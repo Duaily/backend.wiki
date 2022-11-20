@@ -16,9 +16,13 @@ AWS 에서 제공하는 가상의 서버 인스턴스를 EC2라 한다. 프리�
 MySQL로 선택해서 진행했다.
 인스턴스 자동으로 연결하지 말고 따로 보안 그룹 통해서 연결하길 권장한다.
 
+-> application-secret.yml 파일 내에 URL과 USER, PW를 정의해주는 것 외엔 별도의 설정이 필요하지 않다.
+
 ### AWS S3
 
 스토리지 용도로 사용했다. -> 이미지 저장용으로 가장 많이 사용했다.
+
+-> application-secret.yml 파일 내에 버킷명, ACCESS-KEY, SECRET-KEY 를 정의해주는 것 외엔 별도의 설정이 필요하지 않다.
 
 ### Docker-compose
 
