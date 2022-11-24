@@ -14,3 +14,5 @@ Spring Security 설정
 - JwtAuthenticationEntryPoint : 401 에러
 - SecurityConfig : 시큐리티에 필요한 설정
 - SecurityUtil : SecurityContext 에서 전역으로 사용자 정보를 제공하는 유틸 클래스
+
+... 추후 업데이트 예정
