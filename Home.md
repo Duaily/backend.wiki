@@ -1,3 +1,5 @@
 Welcome to the Duaily backend wiki!
 
-![duaily_logo](https://user-images.githubusercontent.com/61505572/202892511-b7a0250b-b53d-4a50-8595-ec80ea019165.jpeg)
+<p align="center">
+<img alt="image" src="https://user-images.githubusercontent.com/61505572/203818846-8e01edcb-660e-4865-a23e-40ae4b8e0e99.png">
+</p>
