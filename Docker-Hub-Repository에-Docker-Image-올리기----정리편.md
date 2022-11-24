@@ -1,4 +1,4 @@
-# 🐳 Docker Hub Repository에 Docker Image 올리기 - 코드리뷰편
+# 🐳 Docker Hub Repository에 Docker Image 올리기 - 정리편
 
 ## 사용 계기
 
